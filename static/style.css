@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #2193b0, #6dd5ed);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: rgb(220, 57, 57);
+    margin-top: 20px;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 40%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.3);
+}
+
+input[type="file"] {
+    padding: 10px;
+    margin: 10px;
+}
+
+input[type="submit"] {
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(to right, #24c6dc, #514a9d);
+}
+
+img {
+    margin: 15px;
+    border: 4px solid white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px black;
+}
+
+h2, h3 {
+    color: white;
+}

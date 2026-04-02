@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edge Detection Project</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Image Edge Detection Project</h1>
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <br>
+        <input type="submit" value="Upload and Detect Edges">
+    </form>
+
+    {% if uploaded %}
+        <h2>Results</h2>
+
+        <h3>Sobel Edge</h3>
+        <img src="{{ url_for('static', filename='output/sobel.jpg') }}" width="300">
+
+        <h3>Prewitt Edge</h3>
+        <img src="{{ url_for('static', filename='output/prewitt.jpg') }}" width="300">
+
+        <h3>Laplacian Edge</h3>
+        <img src="{{ url_for('static', filename='output/laplacian.jpg') }}" width="300">
+
+        <h3>Canny Edge</h3>
+        <img src="{{ url_for('static', filename='output/canny.jpg') }}" width="300">
+    {% endif %}
+
+</body>
+</html>
